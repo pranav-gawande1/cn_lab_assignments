@@ -12,6 +12,7 @@ using namespace std;
 // Generate Hamming Code
 string encodeHamming(string data) {
 
+
     int m = data.length();
     int r = 4;
     int n = m + r;
@@ -170,7 +171,7 @@ int main() {
         return 1;
     }
 
-receiverAddr.sin_addr.s_addr = address;
+    receiverAddr.sin_addr.s_addr = address;
 
     int sent = sendto(
         clientSocket,
